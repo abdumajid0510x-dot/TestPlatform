@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test va Viktorinalar Platformasi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-brain"></i>
+                <span>TestPlatform</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home"><i class="fas fa-home"></i> Bosh sahifa</a></li>
+                <li><a href="#tests"><i class="fas fa-question-circle"></i> Testlar</a></li>
+                <li><a href="#leaderboard"><i class="fas fa-trophy"></i> Reyting</a></li>
+                <li><a href="#about"><i class="fas fa-info-circle"></i> Biz haqimizda</a></li>
+                <li><a href="#contact"><i class="fas fa-envelope"></i> Aloqa</a></li>
+            </ul>
+            <div class="auth-buttons">
+                <button class="btn-register"  ><a style="font-family: sans-serif;" href="./sing.html">Kirish va Ro'yxatdan o'tish</a></button>
+            </div>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Bilimingizni sinab ko'ring!</h1>
+            <p>Turli sohalar bo'yicha testlar va viktorinalar platformasiga xush kelibsiz. O'z bilimingizni sinang va raqobatlashishdan zavqlaning.</p>
+            <div class="hero-buttons">
+                <a href="#tests" class="btn btn-primary">Testni boshlash</a>
+                <a href="#leaderboard" class="btn btn-secondary">Reytingni ko'rish</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1456406644174-8ddd4cd52a06?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Test platformasi">
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <h2 class="section-title">Nega bizni tanlashadi?</h2>
+        <div class="features-container">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-clipboard-check"></i>
+                </div>
+                <h3>100+ Testlar</h3>
+                <p>Turli mavzular bo'yicha 100 dan ortiq test va viktorinalar</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3>Statistika</h3>
+                <p>Natijalaringizni kuzatish va o'sishingizni tahli qilish imkoniyati</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3>Raqobat</h3>
+                <p>Do'stlaringiz va boshqa foydalanuvchilar bilan raqobatlashish</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h3>Mobil mos</h3>
+                <p>Barcha qurilmalarda qulay ishlash imkoniyati</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tests Section -->
+    <section id="tests" class="tests">
+        <h2 class="section-title">Mashhur Testlar</h2>
+        <div class="categories">
+            <button class="category active">Barchasi</button>
+            <button class="category">Matematika</button>
+            <button class="category">Tarix</button>
+            <button class="category">Texnologiya</button>
+            <button class="category">Fan</button>
+            <button class="category">Adabiyot</button>
+        </div>
+        <div class="tests-container">
+            <div class="test-card">
+                <div class="test-header">
+                    <span class="test-category matematika">Matematika</span>
+                    <span class="test-level">O'rtacha</span>
+                </div>
+                <h3 class="test-title">Algebra Testi</h3>
+                <p class="test-description">Algebra asoslari bo'yicha 20 ta savoldan iborat test</p>
+                <div class="test-info">
+                    <div class="info-item">
+                        <i class="fas fa-question-circle"></i>
+                        <span>20 savol</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <span>30 daqiqa</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-user"></i>
+                        <span>5.2k ishtirok</span>
+                    </div>
+                </div>
+                <button class="btn btn-test">Boshlash</button>
+            </div>
+            
+            <div class="test-card">
+                <div class="test-header">
+                    <span class="test-category tarix">Tarix</span>
+                    <span class="test-level">Qiyin</span>
+                </div>
+                <h3 class="test-title">Jahon Tarixi</h3>
+                <p class="test-description">Jahon tarixidagi muhim voqealar haqida test</p>
+                <div class="test-info">
+                    <div class="info-item">
+                        <i class="fas fa-question-circle"></i>
+                        <span>25 savol</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <span>40 daqiqa</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-user"></i>
+                        <span>3.8k ishtirok</span>
+                    </div>
+                </div>
+                <button class="btn btn-test">Boshlash</button>
+            </div>
+            
+            <div class="test-card">
+                <div class="test-header">
+                    <span class="test-category texnologiya">Texnologiya</span>
+                    <span class="test-level">Oson</span>
+                </div>
+                <h3 class="test-title">Dasturlash Asoslari</h3>
+                <p class="test-description">Dasturlashning asosiy tushunchalari bo'yicha test</p>
+                <div class="test-info">
+                    <div class="info-item">
+                        <i class="fas fa-question-circle"></i>
+                        <span>15 savol</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <span>20 daqiqa</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-user"></i>
+                        <span>7.1k ishtirok</span>
+                    </div>
+                </div>
+                <button class="btn btn-test">Boshlash</button>
+            </div>
+        </div>
+        <div class="more-tests">
+            <a href="#" class="btn btn-outline">Barcha testlarni ko'rish</a>
+        </div>
+    </section>
+
+    <!-- Leaderboard Section -->
+    <section id="leaderboard" class="leaderboard">
+        <h2 class="section-title">Top 5 Foydalanuvchi</h2>
+        <div class="leaderboard-container">
+            <div class="leaderboard-card first">
+                <div class="rank">1</div>
+                <div class="user">
+                    <div class="avatar">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <div class="user-info">
+                        <h3>Akmal Jalilov</h3>
+                        <p>Matematika bo'yicha mutaxassis</p>
+                    </div>
+                </div>
+                <div class="score">
+                    <span>9825 ball</span>
+                </div>
+            </div>
+            
+            <div class="leaderboard-card">
+                <div class="rank">2</div>
+                <div class="user">
+                    <div class="avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="user-info">
+                        <h3>Dilnoza Xolmatova</h3>
+                        <p>Tarix bo'yicha mutaxassis</p>
+                    </div>
+                </div>
+                <div class="score">
+                    <span>9540 ball</span>
+                </div>
+            </div>
+            
+            <div class="leaderboard-card">
+                <div class="rank">3</div>
+                <div class="user">
+                    <div class="avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="user-info">
+                        <h3>Javohir Karimov</h3>
+                        <p>Texnologiya bo'yicha mutaxassis</p>
+                    </div>
+                </div>
+                <div class="score">
+                    <span>9210 ball</span>
+                </div>
+            </div>
+            
+            <div class="leaderboard-card">
+                <div class="rank">4</div>
+                <div class="user">
+                    <div class="avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="user-info">
+                        <h3>Madina Sobirova</h3>
+                        <p>Fan bo'yicha mutaxassis</p>
+                    </div>
+                </div>
+                <div class="score">
+                    <span>8945 ball</span>
+                </div>
+            </div>
+            
+            <div class="leaderboard-card">
+                <div class="rank">5</div>
+                <div class="user">
+                    <div class="avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="user-info">
+                        <h3>Sherzod Ismoilov</h3>
+                        <p>Adabiyot bo'yicha mutaxassis</p>
+                    </div>
+                </div>
+                <div class="score">
+                    <span>8765 ball</span>
+                </div>
+            </div>
+        </div>
+        <div class="leaderboard-note">
+            <p>Har hafta eng yuqori natijalarga ega bo'lgan foydalanuvchilar mukofotlarga ega bo'lishadi!</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-content">
+            <h2 class="section-title">Platformamiz haqida</h2>
+            <p>Test va viktorinalar platformasi - bu foydalanuvchilarga turli sohalar bo'yicha bilimlarini sinash, yangi bilimlar olish va raqobatlashish imkoniyatini beruvchi onlayn platforma.</p>
+            <p>Bizning platformamizda 10 dan ortiq soha bo'yicha 100+ testlar mavjud. Har bir test o'ziga xos mavzuga ega va turli darajadagi qiyinchilik darajasida tayyorlangan.</p>
+            <div class="about-stats">
+                <div class="stat">
+                    <h3>10,000+</h3>
+                    <p>Foydalanuvchi</p>
+                </div>
+                <div class="stat">
+                    <h3>100+</h3>
+                    <p>Testlar</p>
+                </div>
+                <div class="stat">
+                    <h3>50,000+</h3>
+                    <p>Test topshirilgan</p>
+                </div>
+            </div>
+        </div>
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Platforma haqida">
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Bog'lanish</h2>
+        <p class="section-subtitle">Savollaringiz bo'lsa, biz bilan bog'lanishingiz mumkin</p>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h3>Email</h3>
+                        <p>ITparkTuproqqala.uz</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h3>Telefon</h3>
+                        <p>+998 90 649 40 60</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h3>Manzil</h3>
+                        <p>Xorazm viloyat, Tuproqqala tumani</p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Ismingiz" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email manzilingiz" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="5" placeholder="Xabaringiz" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Xabarni yuborish</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="logo">
+                    <i class="fas fa-brain"></i>
+                    <span>TestPlatform</span>
+                </div>
+                <p>Bilimingizni sinab ko'ring va raqobatlashishdan zavqlaning.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Tez havolalar</h3>
+                <ul>
+                    <li><a href="#home">Bosh sahifa</a></li>
+                    <li><a href="#tests">Testlar</a></li>
+                    <li><a href="#leaderboard">Reyting</a></li>
+                    <li><a href="#about">Biz haqimizda</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Kategoriyalar</h3>
+                <ul>
+                    <li><a href="#">Matematika</a></li>
+                    <li><a href="#">Tarix</a></li>
+                    <li><a href="#">Texnologiya</a></li>
+                    <li><a href="#">Fan</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Yangiliklar</h3>
+                <p>Yangi testlar haqida birinchi bo'lib xabardor bo'lish uchun obuna bo'ling.</p>
+                <div class="subscribe">
+                    <input type="email" placeholder="Email manzilingiz">
+                    <button class="btn btn-subscribe">Obuna</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 TestPlatform. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+</body>
+</html>
